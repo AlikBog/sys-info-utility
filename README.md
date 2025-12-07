@@ -29,8 +29,3 @@
    - Примеры использования
 
 ## Установка
-
-### Клонирование репозитория
-```bash
-git clone https://github.com/yourusername/sys-info-utility.git
-cd sys-info-utility
